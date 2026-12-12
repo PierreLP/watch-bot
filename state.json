@@ -1129,7 +1129,11 @@
     "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
     "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
     "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-    "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2185,7 +2189,10 @@
     "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
     "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-    "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+    "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -6264,7 +6271,8 @@
     "https://claude.com/resources/articles/explore-artifacts",
     "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
     "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-    "https://www.anthropic.com/research/multi-agent-governance"
+    "https://www.anthropic.com/research/multi-agent-governance",
+    "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
   ],
   "Cursor Blog": [
     "https://cursor.com/changelog/ipad",
@@ -7999,7 +8007,12 @@
     "https://korben.info/gta-vi-acteurs-secret-manni-perez.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/sankaigo-downhill-ski-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/hc-hypercard-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
@@ -8308,7 +8321,8 @@
     "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
     "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
     "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
-    "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/"
+    "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
+    "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/"
   ],
   "Undernews": [
     "https://www.undernews.fr/malwares-virus-antivirus/nouveau-voleur-de-donnees-macos-decouvert-par-group-ib-aucune-detection-sur-virustotal-aucune-exploitation-requise.html",
