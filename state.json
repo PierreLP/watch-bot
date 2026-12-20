@@ -2311,7 +2311,9 @@
     "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
     "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
+    "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -6593,7 +6595,16 @@
     "https://cursor.com/changelog/agent-sdk",
     "https://cursor.com/changelog/build-live-apps",
     "https://cursor.com/changelog/voice-chat",
-    "https://cursor.com/changelog/multiplayer-slack"
+    "https://cursor.com/changelog/multiplayer-slack",
+    "https://cursor.com/blog/security-incident-update",
+    "https://cursor.com/blog/projects-multiplayer",
+    "https://cursor.com/blog/claude-code-extension-security-notice",
+    "https://cursor.com/blog/agent-sdk",
+    "https://cursor.com/blog/improved-token-efficiency",
+    "https://cursor.com/blog/rollouts-and-security-reviewer",
+    "https://cursor.com/blog/projects",
+    "https://cursor.com/blog/self-hosted-machines",
+    "https://cursor.com/blog/firetiger"
   ],
   "Cloudflare Blog": [
     "https://blog.cloudflare.com/cdnjs-dev-platform-migration/",
@@ -8361,7 +8372,10 @@
     "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
@@ -8693,7 +8707,15 @@
     "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
     "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
     "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-    "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/"
+    "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+    "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+    "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+    "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+    "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+    "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+    "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+    "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+    "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/"
   ],
   "Undernews": [
     "https://www.undernews.fr/malwares-virus-antivirus/nouveau-voleur-de-donnees-macos-decouvert-par-group-ib-aucune-detection-sur-virustotal-aucune-exploitation-requise.html",
