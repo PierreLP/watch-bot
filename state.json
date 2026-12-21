@@ -1195,7 +1195,12 @@
     "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
     "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
     "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2313,7 +2318,12 @@
     "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
     "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
     "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -3754,7 +3764,8 @@
     "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
     "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
     "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"
+    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+    "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
   ],
   "SANS Internet Storm Center": [
     "https://isc.sans.edu/diary/rss/33200",
@@ -3978,7 +3989,9 @@
     "https://isc.sans.edu/diary/rss/33596",
     "https://isc.sans.edu/diary/rss/33634",
     "https://isc.sans.edu/diary/rss/33640",
-    "https://isc.sans.edu/diary/rss/33636"
+    "https://isc.sans.edu/diary/rss/33636",
+    "https://isc.sans.edu/diary/rss/33644",
+    "https://isc.sans.edu/diary/rss/33642"
   ],
   "Cisco Talos Intelligence": [
     "https://blog.talosintelligence.com/black-hat-special-rewind-and-revisit/",
@@ -4546,7 +4559,11 @@
     "https://therecord.media/italy-social-media-ban-children",
     "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
     "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-    "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
+    "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+    "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+    "https://therecord.media/eurostar-cyberattack-europe-trains",
+    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
   ],
   "NCSC UK": [
     "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
@@ -6064,7 +6081,10 @@
     "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "https://openai.com/business/customer-stories/qodo",
     "https://openai.com/index/market-beyond-your-means",
-    "https://openai.com/index/faster-inference-with-etched"
+    "https://openai.com/index/faster-inference-with-etched",
+    "https://openai.com/index/voyager",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://openai.com/index/next-generation-game-development"
   ],
   "Anthropic News": [
     "https://www.anthropic.com/news/position-open-weights-models",
@@ -6804,7 +6824,8 @@
     "https://blog.cloudflare.com/radar-2026-year-in-review/",
     "https://blog.cloudflare.com/oidc-workers-bindings/",
     "https://blog.cloudflare.com/crawler-waste-freshness/",
-    "https://blog.cloudflare.com/bgp-during-rpki-outage/"
+    "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "https://blog.cloudflare.com/global-rate-limiting/"
   ],
   "Hugging Face - Blog": [
     "https://huggingface.co/blog/allenai/olmoearth-infrastructure",
@@ -8375,7 +8396,14 @@
     "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
