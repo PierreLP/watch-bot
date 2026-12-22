@@ -1200,7 +1200,19 @@
     "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
     "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
     "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-    "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2323,7 +2335,16 @@
     "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
     "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
     "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -3610,7 +3631,8 @@
     "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
   ],
   "Schneier on Security": [
     "https://www.schneier.com/blog/archives/2026/07/should-you-use-ai-for-a-task-heres-a-simple-way-to-decide.html",
@@ -3991,7 +4013,9 @@
     "https://isc.sans.edu/diary/rss/33640",
     "https://isc.sans.edu/diary/rss/33636",
     "https://isc.sans.edu/diary/rss/33644",
-    "https://isc.sans.edu/diary/rss/33642"
+    "https://isc.sans.edu/diary/rss/33642",
+    "https://isc.sans.edu/diary/rss/33648",
+    "https://isc.sans.edu/diary/rss/33646"
   ],
   "Cisco Talos Intelligence": [
     "https://blog.talosintelligence.com/black-hat-special-rewind-and-revisit/",
@@ -4563,7 +4587,11 @@
     "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
     "https://therecord.media/eurostar-cyberattack-europe-trains",
     "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-    "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+    "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+    "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+    "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+    "https://therecord.media/quest-cyberattack-data-sec"
   ],
   "NCSC UK": [
     "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
@@ -6084,7 +6112,10 @@
     "https://openai.com/index/faster-inference-with-etched",
     "https://openai.com/index/voyager",
     "https://openai.com/index/gpt-ada-physics",
-    "https://openai.com/index/next-generation-game-development"
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex"
   ],
   "Anthropic News": [
     "https://www.anthropic.com/news/position-open-weights-models",
@@ -6143,7 +6174,10 @@
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "https://www.anthropic.com/news/model-hardware-standard-arm",
     "https://www.anthropic.com/conjectures",
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "https://www.anthropic.com/news/updating-claudes-constitution",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
   ],
   "Google DeepMind Blog": [
     "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
@@ -6392,7 +6426,8 @@
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
   ],
   "Claude Blog": [
     "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude",
@@ -6568,7 +6603,8 @@
     "https://claude.com/resources/articles/how-t-mobile-uses-claude",
     "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
     "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
-    "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+    "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+    "https://claude.com/resources/articles/claude-3d-builds"
   ],
   "Cursor Blog": [
     "https://cursor.com/changelog/ipad",
@@ -7834,7 +7870,9 @@
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "https://huggingface.co/blog/mapping-evaluation-ecosystem",
     "https://huggingface.co/blog/smolswarm",
-    "https://huggingface.co/blog/qwen4-harness-adapters"
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   ],
   "Mistral AI": [
     "https://mistral.ai/news/manage-prompts-and-skills-in-studio/",
@@ -8403,7 +8441,11 @@
     "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/easter-egg-windows-nt4-pilote-avi.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/apple-premiers-bureaux-3d.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/fuite-ccijp-carte-de-presse.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
@@ -8743,7 +8785,13 @@
     "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
     "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
     "https://www.zataz.com/pirate-informatique-waltio-auchan/",
-    "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/"
+    "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+    "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+    "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+    "https://www.zataz.com/alphatango/",
+    "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+    "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+    "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/"
   ],
   "Undernews": [
     "https://www.undernews.fr/malwares-virus-antivirus/nouveau-voleur-de-donnees-macos-decouvert-par-group-ib-aucune-detection-sur-virustotal-aucune-exploitation-requise.html",
@@ -8980,6 +9028,10 @@
     "https://www.undernews.fr/reseau-securite/phishing-hoax/usurpation-de-mail-deux-entreprises-sur-trois-exposees.html",
     "https://www.undernews.fr/alertes-securite/vulnerabilite-microsoft-nemesiis-les-commentaires-de-tanium.html",
     "https://www.undernews.fr/reseau-securite/pourquoi-la-defense-cyber-doit-agir-a-la-vitesse-du-reseau.html",
-    "https://www.undernews.fr/reseau-securite/shadow-ia-pres-de-neuf-entreprises-francaises-sur-dix-subissent-deja-les-repercussions-de-son-adoption.html"
+    "https://www.undernews.fr/reseau-securite/shadow-ia-pres-de-neuf-entreprises-francaises-sur-dix-subissent-deja-les-repercussions-de-son-adoption.html",
+    "https://www.undernews.fr/reseau-securite/172-million-de-donnees-volees-liees-a-amazon-ebay-et-aliexpress-selon-fortiguard-labs.html",
+    "https://www.undernews.fr/alertes-securite/kaspersky-decouvre-des-attaques-ciblant-liphone-via-coruna-et-darksword-pour-derober-des-cryptomonnaies-et-pirater-des-comptes-instagram-et-telegram.html",
+    "https://www.undernews.fr/telephonie-phreaking-voip/cybersecurite-mobile-zimperium-alerte-sur-lintensification-des-attaques-ciblant-ios-via-des-centaines-de-sites-web-de-confiance.html",
+    "https://www.undernews.fr/malwares-virus-antivirus/jfrog-decouvre-plus-de-4-000-faux-skills-ia-qui-ciblent-les-mots-de-passe.html"
   ]
 }
