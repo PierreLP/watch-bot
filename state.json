@@ -1232,7 +1232,15 @@
     "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
     "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
     "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2381,7 +2389,9 @@
     "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
     "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
     "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -4065,7 +4075,8 @@
     "https://isc.sans.edu/diary/rss/33648",
     "https://isc.sans.edu/diary/rss/33646",
     "https://isc.sans.edu/diary/rss/33650",
-    "https://isc.sans.edu/diary/rss/33652"
+    "https://isc.sans.edu/diary/rss/33652",
+    "https://isc.sans.edu/diary/rss/33654"
   ],
   "Cisco Talos Intelligence": [
     "https://blog.talosintelligence.com/black-hat-special-rewind-and-revisit/",
@@ -4651,7 +4662,8 @@
     "https://therecord.media/moneygram-new-york-state-5-million-settlement",
     "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
     "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-    "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
+    "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+    "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
   ],
   "NCSC UK": [
     "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
@@ -8880,7 +8892,10 @@
     "https://www.zataz.com/alphatango/",
     "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
     "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
-    "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/"
+    "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+    "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+    "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+    "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/"
   ],
   "Undernews": [
     "https://www.undernews.fr/malwares-virus-antivirus/nouveau-voleur-de-donnees-macos-decouvert-par-group-ib-aucune-detection-sur-virustotal-aucune-exploitation-requise.html",
