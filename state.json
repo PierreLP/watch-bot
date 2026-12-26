@@ -1240,7 +1240,13 @@
     "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
     "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2391,7 +2397,8 @@
     "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
     "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -3845,7 +3852,8 @@
     "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
     "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
     "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-    "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+    "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"
   ],
   "SANS Internet Storm Center": [
     "https://isc.sans.edu/diary/rss/33200",
@@ -8546,7 +8554,10 @@
     "https://korben.info/apollo-ambient.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/syncthing-faille-isolation-dossiers.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/litebox-microsoft-linux-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/litebox-microsoft-linux-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/page-jeux-gratuits-epic-steam-gog.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
