@@ -1246,7 +1246,16 @@
     "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
     "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
     "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2401,7 +2410,14 @@
     "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-    "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+    "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -3294,7 +3310,10 @@
     "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
     "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
     "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
-    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/"
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/"
   ],
   "CISA Advisories": [
     "https://www.cisa.gov/resources-tools/resources/2026-minimum-elements-software-bill-materials-sbom",
@@ -3856,7 +3875,8 @@
     "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
     "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
     "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"
+    "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+    "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
   ],
   "SANS Internet Storm Center": [
     "https://isc.sans.edu/diary/rss/33200",
@@ -4675,7 +4695,9 @@
     "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
     "https://therecord.media/fidelity-uk-investment-platform-data-breach",
     "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-    "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+    "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "https://therecord.media/krakow-poland-cyberattack-outages"
   ],
   "NCSC UK": [
     "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
@@ -6424,7 +6446,8 @@
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "https://deepmind.google/blog/introducing-gemini-helium/",
-    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
   ],
   "Google AI Blog": [
     "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks/",
@@ -6517,7 +6540,8 @@
     "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
   ],
   "Claude Blog": [
     "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude",
@@ -8566,7 +8590,14 @@
     "https://korben.info/gta-san-andreas-new-3ds.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/eztv-pirate-malware-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/game-boy-lecteur-mp3-flac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/bienvenue-nouveau-korben-info.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/bienvenue-nouveau-korben-info.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/shellvetica-unix-police-truetype.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/windows-3-1-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
@@ -8915,7 +8946,9 @@
     "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
     "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
     "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
-    "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/"
+    "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+    "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
+    "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/"
   ],
   "Undernews": [
     "https://www.undernews.fr/malwares-virus-antivirus/nouveau-voleur-de-donnees-macos-decouvert-par-group-ib-aucune-detection-sur-virustotal-aucune-exploitation-requise.html",
@@ -9157,6 +9190,7 @@
     "https://www.undernews.fr/alertes-securite/kaspersky-decouvre-des-attaques-ciblant-liphone-via-coruna-et-darksword-pour-derober-des-cryptomonnaies-et-pirater-des-comptes-instagram-et-telegram.html",
     "https://www.undernews.fr/telephonie-phreaking-voip/cybersecurite-mobile-zimperium-alerte-sur-lintensification-des-attaques-ciblant-ios-via-des-centaines-de-sites-web-de-confiance.html",
     "https://www.undernews.fr/malwares-virus-antivirus/jfrog-decouvre-plus-de-4-000-faux-skills-ia-qui-ciblent-les-mots-de-passe.html",
-    "https://www.undernews.fr/banque-cartes-bancaires/fraude-au-prelevement-sepa-en-france-00014-sur-le-papier-des-failles-structurelles-bien-reelles.html"
+    "https://www.undernews.fr/banque-cartes-bancaires/fraude-au-prelevement-sepa-en-france-00014-sur-le-papier-des-failles-structurelles-bien-reelles.html",
+    "https://www.undernews.fr/reseau-securite/internet-lockdown-2027-scenario-de-paralysie.html"
   ]
 }
