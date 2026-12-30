@@ -1268,7 +1268,14 @@
     "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
     "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
     "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-    "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2438,7 +2445,16 @@
     "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
     "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
     "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -3334,7 +3350,10 @@
     "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
     "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
     "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
-    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/"
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+    "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/"
   ],
   "CISA Advisories": [
     "https://www.cisa.gov/resources-tools/resources/2026-minimum-elements-software-bill-materials-sbom",
@@ -3700,7 +3719,8 @@
     "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
     "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
     "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
   ],
   "Krebs on Security": [
     "https://krebsonsecurity.com/2026/07/lg-to-ban-residential-proxies-from-smart-tv-apps/",
@@ -3739,7 +3759,8 @@
     "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
   ],
   "Schneier on Security": [
     "https://www.schneier.com/blog/archives/2026/07/should-you-use-ai-for-a-task-heres-a-simple-way-to-decide.html",
@@ -4132,7 +4153,8 @@
     "https://isc.sans.edu/diary/rss/33652",
     "https://isc.sans.edu/diary/rss/33654",
     "https://isc.sans.edu/diary/rss/33656",
-    "https://isc.sans.edu/diary/rss/33658"
+    "https://isc.sans.edu/diary/rss/33658",
+    "https://isc.sans.edu/diary/rss/33660"
   ],
   "Cisco Talos Intelligence": [
     "https://blog.talosintelligence.com/black-hat-special-rewind-and-revisit/",
@@ -4726,7 +4748,12 @@
     "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
     "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
     "https://therecord.media/arizona-cyberattack-university-ai",
-    "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+    "https://therecord.media/slovakia-cyberattack-government-office",
+    "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "https://therecord.media/wyoming-state-government-cyberattacks",
+    "https://therecord.media/playstation-privacy-policy-ai",
+    "https://therecord.media/starlink-hack-vienna-students"
   ],
   "NCSC UK": [
     "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
@@ -6570,7 +6597,9 @@
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
   ],
   "Claude Blog": [
     "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude",
@@ -8635,7 +8664,12 @@
     "https://korben.info/airpods-pro-3-bug-stockage-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/windroid-windows-10-mobile-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/windows-98-mac-apple-silicon-neo98.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/freenet-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/iphone-bund-diensthandy.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
@@ -8991,7 +9025,17 @@
     "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
     "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
     "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
-    "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/"
+    "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
+    "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+    "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+    "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+    "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+    "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+    "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+    "https://www.zataz.com/voided/",
+    "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+    "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+    "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/"
   ],
   "Undernews": [
     "https://www.undernews.fr/malwares-virus-antivirus/nouveau-voleur-de-donnees-macos-decouvert-par-group-ib-aucune-detection-sur-virustotal-aucune-exploitation-requise.html",
