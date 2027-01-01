@@ -1284,7 +1284,15 @@
     "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
     "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
     "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-    "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
   ],
   "BleepingComputer": [
     "https://www.bleepingcomputer.com/news/security/russian-hackers-exploit-exchange-owa-zero-day-for-long-term-mailbox-access/",
@@ -2467,7 +2475,12 @@
     "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
     "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
     "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-    "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+    "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
   ],
   "CERT-FR (ANSSI)": [
     "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0320/",
@@ -3734,7 +3747,8 @@
     "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
     "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+    "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
   ],
   "Krebs on Security": [
     "https://krebsonsecurity.com/2026/07/lg-to-ban-residential-proxies-from-smart-tv-apps/",
@@ -3934,7 +3948,8 @@
     "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
     "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
     "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-    "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html"
+    "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+    "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
   ],
   "SANS Internet Storm Center": [
     "https://isc.sans.edu/diary/rss/33200",
@@ -4170,7 +4185,8 @@
     "https://isc.sans.edu/diary/rss/33658",
     "https://isc.sans.edu/diary/rss/33660",
     "https://isc.sans.edu/diary/rss/33664",
-    "https://isc.sans.edu/diary/rss/33662"
+    "https://isc.sans.edu/diary/rss/33662",
+    "https://isc.sans.edu/diary/rss/33666"
   ],
   "Cisco Talos Intelligence": [
     "https://blog.talosintelligence.com/black-hat-special-rewind-and-revisit/",
@@ -4774,7 +4790,8 @@
     "https://therecord.media/spain-football-rfef-cyberattack",
     "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
     "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
-    "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement"
+    "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+    "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
   ],
   "NCSC UK": [
     "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
@@ -8071,7 +8088,8 @@
     "https://huggingface.co/blog/smolswarm",
     "https://huggingface.co/blog/qwen4-harness-adapters",
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/agentic-resource-discovery"
   ],
   "Mistral AI": [
     "https://mistral.ai/news/manage-prompts-and-skills-in-studio/",
@@ -8692,7 +8710,8 @@
     "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/iphone-bund-diensthandy.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
     "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-    "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+    "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "https://korben.info/pocketnt-windows-11-android-sans-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
   ],
   "ZATAZ": [
     "https://www.zataz.com/planity-visee-par-une-vente-presumee-de-donnees-piratees/",
